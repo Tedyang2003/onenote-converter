@@ -1,11 +1,15 @@
 {
   "name": "@tedyang2003/onenote-converter-wasm",
+  "scripts": {
+    "build": "wasm-pack build --target nodejs --release ./renderer && node tools/patch-pkg-json.js",
+    "patch-pkg": "node tools/patch-pkg-json.js"
+  },
   "collaborators": [
     "Pedro Luiz <pedrlz.frn@gmail.com>",
     "Tedyang2003"
   ],
   "description": "Convert Microsoft OneNote notebooks to HTML — isolated WASM build extracted from Joplin's onenote-converter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MPL-2.0-no-copyleft-exception",
   "repository": {
     "type": "git",
@@ -22,6 +26,6 @@
   "types": "renderer.d.ts",
   "keywords": ["onenote"],
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "access": "public"
   }
 }
