@@ -1,21 +1,27 @@
 {
-  "name": "@joplin/onenote-converter",
-  "publishConfig": {
-    "access": "public"
-  },
-  "description": "Used to import a OneNote archive into Joplin",
-  "version": "3.7.0",
+  "name": "@tedyang2003/onenote-converter-wasm",
+  "collaborators": [
+    "Pedro Luiz <pedrlz.frn@gmail.com>",
+    "Tedyang2003"
+  ],
+  "description": "Convert Microsoft OneNote notebooks to HTML — isolated WASM build extracted from Joplin's onenote-converter",
+  "version": "1.0.0",
   "license": "MPL-2.0-no-copyleft-exception",
-  "repository": "https://github.com/laurent22/joplin/tree/dev/packages/onenote-converter",
-  "main": "./renderer/pkg/renderer.js",
-  "scripts": {
-    "build": "node ./tools/build.js --profile=release",
-    "buildDev": "node ./tools/build.js --profile=dev",
-    "test": "node ./tools/test.js"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tedyang2003/onenote-converter"
   },
-  "devDependencies": {
-    "wasm-pack": "0.13.1",
-    "yargs": "17.7.2"
-  },
-  "gitHead": "500e4c02809d3ebe463aa590e86f541d1ef0661c"
+  "files": [
+    "renderer_bg.wasm",
+    "renderer.js",
+    "renderer.d.ts",
+    "snippets",
+    "LICENSE"
+  ],
+  "main": "renderer.js",
+  "types": "renderer.d.ts",
+  "keywords": ["onenote"],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
